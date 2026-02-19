@@ -1,0 +1,1 @@
+import{w as i,p as e}from"./chunk-EPOLDU6W-CP3WDhNt.js";const n=i(function(){return e.jsx("div",{children:e.jsx("ul",{children:["item1","item2","item3"].map(t=>e.jsx("li",{children:t}))})})});export{n as default};
